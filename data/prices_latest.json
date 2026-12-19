@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:54:25+00:00",
+  "generated_at": "2026-12-19T14:10:44+00:00",
   "date": "2026-12-19",
   "unit": "EUR/MWh",
   "hours": [
@@ -143,6 +143,35 @@
         175.2125,
         174.47750000000002,
         163.89249999999998
+      ]
+    },
+    "NL": {
+      "bzn": "NL",
+      "prices": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "BE": {
@@ -408,7 +437,6 @@
     }
   },
   "skipped": [
-    "GB(GB): HTTPStatusError",
-    "NL(NL): HTTPStatusError"
+    "GB(GB): HTTPStatusError"
   ]
 }
