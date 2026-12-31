@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:58:31+00:00",
+  "generated_at": "2026-12-31T11:19:32+00:00",
   "date": "2026-12-31",
   "unit": "MW",
   "hours": [
@@ -38,11 +38,12 @@
     "NL: ReadTimeout",
     "BE: ReadTimeout",
     "AT: ReadTimeout",
+    "CH: ReadTimeout",
     "PL: ReadTimeout",
     "CZ: ReadTimeout",
     "DK: ReadTimeout",
     "SE: ReadTimeout",
-    "NO: ReadTimeout",
+    "NO: HTTPStatusError",
     "PT: ReadTimeout"
   ]
 }
