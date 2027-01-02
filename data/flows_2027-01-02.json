@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:29:58+00:00",
+  "generated_at": "2027-01-02T14:00:45+00:00",
   "date": "2027-01-02",
   "unit": "MW",
   "hours": [
@@ -31,6 +31,7 @@
   "pairs": {},
   "skipped": [
     "DE: ReadTimeout",
+    "FR: ReadTimeout",
     "ES: ReadTimeout",
     "IT: ReadTimeout",
     "GB: ReadTimeout",
